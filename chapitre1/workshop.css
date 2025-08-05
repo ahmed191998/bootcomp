@@ -1,0 +1,29 @@
+nav ul {
+    background-color: rgb(114, 140, 220);
+    display: flex ;
+    offset-distance: 20px;
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+    justify-content: center;
+    font-size: 30px;
+    border: solid 3px black;
+
+
+}
+
+body{
+    margin: 20px 20px 20px 20px;
+    border: 5px solid blueviolet;
+    padding: 10px 10px 10px 10px;
+}
+#Contact{
+    
+    text-align: center;
+    justify-content: center;
+    background-color: aquamarine;
+    border: 3px solid black;
+    margin-left: 400px;
+    margin-right: 400px;
+
+}

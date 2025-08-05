@@ -1,0 +1,17 @@
+body{
+    max-width: 2400px;
+    text-align: center;
+    border: 2px black solid ;
+    padding: 15px;
+}
+img{
+    box-shadow: 15px 15px 15px rgb(136, 136, 7);
+}
+ul{
+    list-style: none;
+    background-color: chartreuse;
+}
+a{
+    font-size: x-large;
+    text-decoration: none;
+}

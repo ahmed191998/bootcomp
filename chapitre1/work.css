@@ -1,0 +1,16 @@
+body{
+    background-color: aqua;
+    border: 8px solid black ;
+    border-radius: 6px;
+    margin: 15px 15px 15px 15px;
+    padding: 15px 15px 15px 15px;
+    
+};
+form{
+    width: max-content;
+    text-align: center;
+};
+.h3{
+    font-weight: bold;
+    text-shadow: 15px 15px 10px black;
+}
